@@ -12,6 +12,7 @@
     <string name="desc_const_e">歐拉數</string>
     <string name="desc_const_pi">圓周率</string>
     <string name="desc_dec_point">小數點</string>
+    <string name="desc_paren">括號</string>
     <string name="desc_lparen">左括弧</string>
     <string name="desc_rparen">右括弧</string>
     <string name="desc_fun_cos">餘弦</string>
@@ -54,8 +55,8 @@
     <string name="timeout">數值可能為無限或未定義。</string>
     <string name="ok_remove_timeout">延長逾時時間</string>
     <string name="dismiss">關閉</string>
-    <string name="exact">(準確)</string>
-    <string name="approximate">(最後一個數字 ±1)</string>
+    <string name="exact">（準確）</string>
+    <string name="approximate">（最後一個數字 ±1）</string>
     <string name="menu_leading">作答時使用前置數字</string>
     <string name="menu_fraction">以分數作答</string>
     <string name="menu_licenses">開放原始碼授權</string>
